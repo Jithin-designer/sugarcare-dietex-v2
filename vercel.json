@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "api/server.js": { "includeFiles": "SKILL-DIETEX.md,index.html" }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/server" }
+  ]
+}
