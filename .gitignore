@@ -5,3 +5,4 @@ node_modules/
 archive/
 .vercel
 .env*.local
+.claude/
