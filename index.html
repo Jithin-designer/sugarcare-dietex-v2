@@ -476,7 +476,7 @@ async function generate() {
   document.getElementById('partialWarn').style.display = 'none';
 
   try {
-    const res = await fetch('/api/generate', {
+    const res = await fetch('/api/generate-gemini', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ patientSummary: summary })
